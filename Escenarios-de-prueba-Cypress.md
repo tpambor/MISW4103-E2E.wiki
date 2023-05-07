@@ -10,10 +10,11 @@ Funcionalidad| Escenario|
  Editar perfil | Edit profile with full name |
  Editar perfil | Edit profile with Facebook url |
  Editar perfil | Edit profile with location |
- Editar perfil | Edit profile without location |
+ Editar perfil | Edit profile with Website |
  Editar perfil | Edit profile with Twitter url |
- Editar perfil | Edit profile with a biography of 200 characters |
- Editar perfil | Edit profile with a biography of 300 characters |
+ Editar perfil | Edit profile with a short biography |
+ Editar perfil | Edit profile with a very long biography |
+ Editar perfil | Save a profile without making changes |
  Crear Tag | Create a tag with a name |
  Crear Tag | Create a tag without a name |
  Crear Tag | Create a tag with a name and a color |
