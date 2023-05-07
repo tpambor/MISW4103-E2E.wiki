@@ -7,14 +7,14 @@ A pesar de que los escenarios se asocian a una funcionalidad principal, internam
 
 | # | Funcionalidad| Escenario|
 | -- | -- | -- |
-|  1 | Editar perfil | Edit profile with full name |
-|  2 | Editar perfil | Edit profile with Facebook url |
+|  1 | Editar perfil | Edit profile with biography |
+|  2 | Editar perfil | Edit profile with fullname |
 |  3 | Editar perfil | Edit profile with location |
-|  4 | Editar perfil | Edit profile with Website |
-|  5 | Editar perfil | Edit profile with Twitter url |
-|  6 | Editar perfil | Edit profile with a short biography |
-|  7 | Editar perfil | Edit profile with a very long biography |
-|  8 | Editar perfil | Save a profile without making changes |
+|  4 | Editar perfil | Edit profile with Website|
+|  5 | Editar perfil | Edit profile with facebook url |
+|  6 | Editar perfil | Edit profile with Twitter url |
+|  7 | Editar perfil | Edit profile with a short biography |
+|  8 | Editar perfil | Edit profile with a very long biography |
 |  9 | Crear Tag | Create a tag with a name |
 | 10 | Crear Tag | Create a tag without a name |
 | 11 | Crear Tag | Create a tag with a name and a color |
