@@ -15,7 +15,8 @@ Funcionalidad| Escenario|
  Edit Profile | Edit profile only with full name |
  Edit Profile | Edit profile only with bio |
  Edit Profile | Edit profile only with location |
- Edit Profile | Edit profile only with user-website|
+ Edit Profile | Edit profile only with website|
+ Edit Profile | Edit profile only with facebook url|
  Edit Profile | Edit profile only with twitter url|
 
 <!--EndFragment-->
