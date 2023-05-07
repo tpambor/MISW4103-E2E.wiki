@@ -1,7 +1,8 @@
 Se presenta la comparación entre los frameworks  Cypress y Kraken
 
 Ventajas | Desventajas
--- | --|**Cypress** |
+-- | --
+|**Cypress** |
 Es una herrameinta opensource | Varios bloqueos en la aplicación | Cypress
 Muy buena documentación | Algunas veces los errores no son tan detallados
 Curva de aprendizaje no es tan alta | Limitación multiplataforma
