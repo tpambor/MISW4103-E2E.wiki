@@ -3,8 +3,8 @@
 <!--StartFragment-->
 
 Funcionalidad| Escenario| 
--- | -- | --
- Editar perfil | Edit profile with full name |
+-- | -- 
+ Editar perfil | Edit profile with full namze |
  Editar perfil | Edit profile with facebook url |
  Editar perfil | Edit profile with location |
  Editar perfil | Edit profile without location |
