@@ -13,18 +13,19 @@ A pesar de que los escenarios se asocian a una funcionalidad principal, internam
 | 4|Create Post | Create and publish a post with a slug |
 | 5|Create Post | Create a draft post with a tag |
 |6| Create Post | Create a post scheduled for later |
-| 7|Edit Profile | Edit profile only with full name |
-| 8|Edit Profile | Edit profile only with bio |
-| 9|Edit Profile | Edit profile only with location |
-| 10|Edit Profile | Edit profile only with website|
- |11|Edit Profile | Edit profile only with facebook url|
- |12|Edit Profile | Edit profile only with twitter url|
-|13| Create Tag | Create a tag with a name |
-|14 | Create Tag | Create a tag without a name |
-|15 | Create Tag | Create a tag with a name and a color |
-|16 | Create Tag | Create a tag with a name and a invalid color|
-|17 | Create Tag | Create a tag with short description |
-|18 | Create Tag | Create a tag with long description |
+| 7|Edit Profile | Edit profile bio and save |
+| 8|Edit Profile | Edit profile only with full name |
+| 9|Edit Profile | Edit profile only with bio |
+| 10|Edit Profile | Edit profile only with location |
+| 11|Edit Profile | Edit profile only with website|
+ |12|Edit Profile | Edit profile only with facebook url|
+ |13|Edit Profile | Edit profile only with twitter url|
+|14| Create Tag | Create a tag with a name |
+|15 | Create Tag | Create a tag without a name |
+|16 | Create Tag | Create a tag with a name and a color |
+|17 | Create Tag | Create a tag with a name and a invalid color|
+|18 | Create Tag | Create a tag with short description |
+|19 | Create Tag | Create a tag with long description |
 
 <!--EndFragment-->
 </body>
