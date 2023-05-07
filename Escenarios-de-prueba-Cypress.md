@@ -1,16 +1,26 @@
 <html>
 <body>
+
+A pesar de que los escenarios se asocian a una funcionalidad principal, internamente cubren más de una funcionalidad. Por ejemplo, al crear un tag solo con nombre (Create a tag with name) se cubre el inicio de sesión (sign in), crear tag y listar tags.
+
 <!--StartFragment-->
 
-Funcionalidad| Escenario| 
+Funcionalidad| Escenario|
 -- | -- 
- Editar perfil | Edit profile with full namze |
- Editar perfil | Edit profile with facebook url |
+ Editar perfil | Edit profile with full name |
+ Editar perfil | Edit profile with Facebook url |
  Editar perfil | Edit profile with location |
  Editar perfil | Edit profile without location |
- Editar perfil | Edit profile with twitter url |
- Editar perfil | Edit profile without  biografy with 200 charaters |
- Editar perfil |  Edit profile without  biografy with 300 charaters |
+ Editar perfil | Edit profile with Twitter url |
+ Editar perfil | Edit profile with a biography of 200 characters |
+ Editar perfil | Edit profile with a biography of 300 characters |
+ Crear Tag | Create a tag with a name |
+ Crear Tag | Create a tag without a name |
+ Crear Tag | Create a tag with a name and a color |
+ Crear Tag | Create a tag with a name and an invalid color |
+ Crear Tag | Create a tag with a name and a short description |
+ Crear Tag | Create a tag with a name and a very long description |
+ Crear Tag | Discard a new tag |
 <!--EndFragment-->
 </body>
 </html>
