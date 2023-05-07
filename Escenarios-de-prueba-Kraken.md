@@ -18,10 +18,10 @@ A pesar de que los escenarios se asocian a una funcionalidad principal, internam
 | 9|Edit Profile | Edit profile only with location |
 | 10|Edit Profile | Edit profile only with website |
 | 11|Edit Profile | Edit profile only with facebook url|
- |12|Edit Profile | Edit profile only with twitter url|
- |13|Edit Profile | Edit profile with a short biography|
-|14|Edit Profile | Save a Profile without making changes|
-|15| Create Tag | Create a tag with a name |
+| 12|Edit Profile | Edit profile only with twitter url|
+| 13|Edit Profile | Edit profile with a short biography|
+| 14|Edit Profile | Save a Profile without making changes|
+| 15| Create Tag | Create a tag with a name |
 |16 | Create Tag | Create a tag without a name |
 |17 | Create Tag | Create a tag with a name and a color |
 |18 | Create Tag | Create a tag with a name and a invalid color|
