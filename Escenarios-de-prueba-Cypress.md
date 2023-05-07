@@ -21,6 +21,13 @@ Funcionalidad| Escenario|
  Crear Tag | Create a tag with a name and a short description |
  Crear Tag | Create a tag with a name and a very long description |
  Crear Tag | Discard a new tag |
+ Crear Post | Create a draft post with only the title |
+ Crear Post | Create a draft post with title and description |
+ Crear Post | Create and publish a post with title and description |
+ Crear Post | Create and publish a post with a slug |
+ Crear Post | Create a draft post with a tag |
+ Crear Post | Create a post scheduled for later |
+
 <!--EndFragment-->
 </body>
 </html>
