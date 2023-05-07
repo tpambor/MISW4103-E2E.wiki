@@ -13,6 +13,11 @@ Funcionalidad| Escenario|
  Create Post | Create and publish a post with a slug |
  Create Post | Create a draft post with a tag |
  Edit Profile | Edit profile only with full name |
+ Edit Profile | Edit profile only with bio |
+ Edit Profile | Edit profile only with location |
+ Edit Profile | Edit profile only with user-website|
+ Edit Profile | Edit profile only with twitter url|
+
 <!--EndFragment-->
 </body>
 </html>
