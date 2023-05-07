@@ -5,29 +5,29 @@ A pesar de que los escenarios se asocian a una funcionalidad principal, internam
 
 <!--StartFragment-->
 
-Funcionalidad| Escenario|
--- | -- 
- Editar perfil | Edit profile with full name |
- Editar perfil | Edit profile with Facebook url |
- Editar perfil | Edit profile with location |
- Editar perfil | Edit profile with Website |
- Editar perfil | Edit profile with Twitter url |
- Editar perfil | Edit profile with a short biography |
- Editar perfil | Edit profile with a very long biography |
- Editar perfil | Save a profile without making changes |
- Crear Tag | Create a tag with a name |
- Crear Tag | Create a tag without a name |
- Crear Tag | Create a tag with a name and a color |
- Crear Tag | Create a tag with a name and an invalid color |
- Crear Tag | Create a tag with a name and a short description |
- Crear Tag | Create a tag with a name and a very long description |
- Crear Tag | Discard a new tag |
- Crear Post | Create a draft post with only the title |
- Crear Post | Create a draft post with title and description |
- Crear Post | Create and publish a post with title and description |
- Crear Post | Create and publish a post with a slug |
- Crear Post | Create a draft post with a tag |
- Crear Post | Create a post scheduled for later |
+# | Funcionalidad| Escenario|
+ -- | -- | -- 
+  1 | Editar perfil | Edit profile with full name |
+  2 | Editar perfil | Edit profile with Facebook url |
+  3 | Editar perfil | Edit profile with location |
+  4 | Editar perfil | Edit profile with Website |
+  5 | Editar perfil | Edit profile with Twitter url |
+  6 | Editar perfil | Edit profile with a short biography |
+  7 | Editar perfil | Edit profile with a very long biography |
+  8 | Editar perfil | Save a profile without making changes |
+  9 | Crear Tag | Create a tag with a name |
+ 10 | Crear Tag | Create a tag without a name |
+ 11 | Crear Tag | Create a tag with a name and a color |
+ 12 | Crear Tag | Create a tag with a name and an invalid color |
+ 13 | Crear Tag | Create a tag with a name and a short description |
+ 14 | Crear Tag | Create a tag with a name and a very long description |
+ 15 | Crear Tag | Discard a new tag |
+ 16 | Crear Post | Create a draft post with only the title |
+ 17 | Crear Post | Create a draft post with title and description |
+ 18 | Crear Post | Create and publish a post with title and description |
+ 19 | Crear Post | Create and publish a post with a slug |
+ 20 | Crear Post | Create a draft post with a tag |
+ 21 | Crear Post | Create a post scheduled for later |
 
 <!--EndFragment-->
 </body>
