@@ -24,7 +24,7 @@ A pesar de que los escenarios se asocian a una funcionalidad principal, internam
 |16 | Create Tag | Create a tag with a name and a color |
 |17 | Create Tag | Create a tag with a name and a invalid color|
 |18 | Create Tag | Create a tag with short description |
-|19 | Create Tag | Create a tag with short description |
+|19 | Create Tag | Create a tag with long description |
 
 <!--EndFragment-->
 </body>
