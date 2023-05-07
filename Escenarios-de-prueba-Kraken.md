@@ -7,7 +7,7 @@ A pesar de que los escenarios se asocian a una funcionalidad principal, internam
 
 Funcionalidad| Escenario|
 -- | -- | --
-1| Create Post | Create a draft post with only the title |
+|1| Create Post | Create a draft post with only the title |
  2|Create Post | Create a draft post with title and description |
  3|Create Post | Create and publish a post with title and description |
  4|Create Post | Create and publish a post with a slug |
