@@ -12,7 +12,7 @@ Funcionalidad| Escenario|
  Create Post | Create and publish a post with title and description |
  Create Post | Create and publish a post with a slug |
  Create Post | Create a draft post with a tag |
-
+ Edit Profile | Edit full name |
 <!--EndFragment-->
 </body>
 </html>
